@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мария Родионова — дизайн интерьера квартир под реализацию</title>
+  <meta name="description" content="Дизайнер интерьеров. Создаю полный дизайн-проект квартиры под реализацию: планировка, визуализация, чертежи, подбор материалов и мебели. Подготовлю квартиру под сдачу или продажу.">
+  <meta name="theme-color" content="#f4f0e6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <div class="header__bar">
+      <a class="logo" href="#top" aria-label="Мария Родионова — на главную">
+        <span class="logo__mark" aria-hidden="true">МР</span>
+        <span class="logo__text">Мария Родионова</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#works">Работы</a>
+        <a href="#mood" data-nav>Настроение</a>
+        <a href="#booking">Калькулятор</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__side">
+        <a class="btn btn--dark header__cta" href="#booking">
+          Оставить заявку
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__word" aria-hidden="true">ДИЗАЙН</div>
+
+    <div class="wrap hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow">Дизайнер интерьеров · Дизайн-проект</p>
+        <h1 class="hero__title">Мария Родионова</h1>
+        <p class="hero__lead">Дизайнер интерьеров. Создаю полный дизайн-проект квартиры под реализацию: планировка, визуализация, чертежи, подбор материалов и мебели. Подготовлю квартиру под сдачу или продажу.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="#services">
+            Смотреть услуги
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#booking">Рассчитать стоимость</a>
+        </div>
+
+        <ul class="stats">
+          <li class="stat">
+            <span class="stat__value"><span data-count="3500">0</span> ₽</span>
+            <span class="stat__label">за м² дизайн-проект</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><span data-count="4">0</span></span>
+            <span class="stat__label">услуги для дома</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><span data-count="5">0</span></span>
+            <span class="stat__label">работ</span>
+          </li>
+        </ul>
+      </div>
+
+      <figure class="founder founder--portrait reveal">
+        <img src="assets/founder.jpg" alt="Мария Родионова, дизайнер интерьеров" width="864" height="1151">
+        <figcaption class="founder__plate">
+          <span class="founder__name">Мария Родионова</span>
+          <span class="founder__role">Дизайнер интерьеров</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Услуги</p>
+          <h2 class="title">Наши услуги</h2>
+        </div>
+        <p class="section__note">От планировочного решения до полного дизайн-проекта и реализации под ключ. Нажмите на карточку, чтобы узнать подробности и оставить заявку.</p>
+      </div>
+
+      <div class="houses__grid">
+        <article class="house reveal" data-house="full">
+          <div class="house__media">
+            <span class="badge">3 500 ₽/м²</span>
+            <img src="assets/service-full-1.jpg" alt="Гостиная в полном дизайн-проекте квартиры" loading="lazy" width="540" height="675">
+          </div>
+          <div class="house__body">
+            <h3 class="house__name">Полный дизайн-проект</h3>
+            <p class="house__desc">Планировка, визуализация, чертежи</p>
+            <p class="house__price"><b>3 500 ₽</b> / м²</p>
+            <button class="btn btn--dark house__pick" type="button" data-house="full">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="house reveal" data-house="planning">
+          <div class="house__media">
+            <span class="badge">400 ₽/м²</span>
+            <img src="assets/service-planning-1.jpg" alt="Планировочное решение квартиры на плане" loading="lazy" width="640" height="523">
+          </div>
+          <div class="house__body">
+            <h3 class="house__name">Планировочное решение</h3>
+            <p class="house__desc">Варианты расстановки мебели</p>
+            <p class="house__price"><b>400 ₽</b> / м²</p>
+            <button class="btn btn--dark house__pick" type="button" data-house="planning">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="house reveal" data-house="realization">
+          <div class="house__media">
+            <span class="badge">от 17 000 ₽/м²</span>
+            <img src="assets/service-realization-1.jpg" alt="Гостиная, реализованная под ключ" loading="lazy" width="486" height="304">
+          </div>
+          <div class="house__body">
+            <h3 class="house__name">Реализация</h3>
+            <p class="house__desc">Полный цикл реализации под ключ</p>
+            <p class="house__price"><b>от 17 000 ₽</b> / м²</p>
+            <button class="btn btn--dark house__pick" type="button" data-house="realization">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="house reveal" data-house="sale">
+          <div class="house__media">
+            <span class="badge">по договоренности</span>
+            <img src="assets/service-sale.jpg" alt="Гостиная, подготовленная к продаже или сдаче" loading="lazy" width="1080" height="1029">
+          </div>
+          <div class="house__body">
+            <h3 class="house__name">Подготовка под сдачу/продажу</h3>
+            <p class="house__desc">Предпродажная подготовка</p>
+            <p class="house__price"><b>По договоренности</b></p>
+            <button class="btn btn--dark house__pick" type="button" data-house="sale">Подробнее</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="houses__note reveal">Стоимость зависит от площади, планировки и состава работ. Точную смету фиксируем в договоре после замера и брифа.</p>
+    </div>
+  </section>
+
+  <!-- РАБОТЫ -->
+  <section class="works" id="works">
+    <div class="works__pin">
+      <div class="works__head">
+        <div>
+          <p class="eyebrow">Портфолио</p>
+          <h2 class="title">Наши работы</h2>
+        </div>
+        <p class="section__note">Прокрутите — лента сдвинется. Или потяните её мышью.</p>
+      </div>
+
+      <div class="works__viewport">
+        <div class="works__track">
+          <figure class="work">
+            <img src="assets/work-01.jpg" alt="Двусветная гостиная с высокими окнами и мягкими шторами" loading="lazy" width="1080" height="1029">
+            <figcaption class="work__label">гостиная</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-02.jpg" alt="Кухня с деревянными фасадами и белой плиткой" loading="lazy" width="1080" height="1286">
+            <figcaption class="work__label">кухня</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-03.jpg" alt="Спальня с бордовым стеллажом и красным креслом" loading="lazy" width="640" height="892">
+            <figcaption class="work__label">спальня</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-04.jpg" alt="Спальня в сине-бордовой гамме с подвесным светильником" loading="lazy" width="1080" height="914">
+            <figcaption class="work__label">спальня</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-05.jpg" alt="Гостиная с ТВ-зоной, деревянными панелями и панорамными окнами" loading="lazy" width="1080" height="1234">
+            <figcaption class="work__label">гостиная с ТВ-зоной</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- НАСТРОЕНИЕ -->
+  <section class="section mood" id="mood">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Настроение</p>
+          <h2 class="title">Выберите задачу по настроению</h2>
+        </div>
+        <p class="section__note">Подскажем, с какого формата начать. Нажмите на настроение — покажем подходящий сценарий и услугу для расчёта.</p>
+      </div>
+
+      <div class="mood__buttons reveal" role="group" aria-label="Формат работы">
+        <button class="mood__btn" type="button" data-mood="turnkey" aria-pressed="false">Квартира под ключ</button>
+        <button class="mood__btn" type="button" data-mood="sale" aria-pressed="false">Под сдачу/продажу</button>
+        <button class="mood__btn" type="button" data-mood="planning" aria-pressed="false">Только планировка</button>
+      </div>
+
+      <div class="mood__result" id="mood-result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section class="section booking" id="booking">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Калькулятор</p>
+          <h2 class="title">Рассчитайте стоимость</h2>
+        </div>
+        <p class="section__note">Выберите услугу и площадь — стоимость пересчитается автоматически. Оплата на сайте не нужна: свяжемся, уточним детали и подготовим смету.</p>
+      </div>
+
+      <form class="book reveal" id="bookForm" novalidate>
+        <div class="book__fields">
+          <label class="field">
+            <span class="field__label">Услуга</span>
+            <select class="field__input" id="serviceSelect" name="service">
+              <option value="full">Дизайн-проект</option>
+              <option value="planning">Планировка</option>
+              <option value="realization">Реализация</option>
+              <option value="sale">Под сдачу/продажу</option>
+            </select>
+          </label>
+
+          <div class="field">
+            <span class="field__label">Площадь квартиры</span>
+            <div class="range">
+              <input class="range__input" type="range" id="areaRange" name="area" min="20" max="300" step="5" value="60" aria-label="Площадь квартиры, м²">
+              <output class="range__value" id="areaValue" for="areaRange">60 м²</output>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field__label">Как вас зовут</span>
+              <input class="field__input" type="text" id="nameInput" name="name" placeholder="Имя" autocomplete="name">
+            </label>
+            <label class="field">
+              <span class="field__label">Телефон</span>
+              <input class="field__input" type="tel" id="phoneInput" name="phone" placeholder="+7 ___ ___-__-__" autocomplete="tel">
+            </label>
+          </div>
+        </div>
+
+        <aside class="book__summary">
+          <p class="book__sum-label">Примерная стоимость</p>
+          <p class="book__sum" id="sumPrice">—</p>
+          <p class="book__total" id="sumTotal">Выберите услугу и площадь</p>
+          <ul class="book__breakdown" id="breakdown"></ul>
+          <button class="btn btn--dark book__submit" type="submit">
+            Оставить заявку
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="book__hint">Расчёт примерный. Точную стоимость зафиксируем в договоре после замера и брифа.</p>
+        </aside>
+      </form>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section contacts" id="contacts">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h2 class="title">Обсудим ваш проект</h2>
+        </div>
+        <p class="section__note">Оставьте заявку, и мы свяжемся с вами для консультации.</p>
+      </div>
+
+      <div class="contacts__grid reveal">
+        <div class="contacts__card">
+          <p class="eyebrow">Связь</p>
+          <h3 class="contacts__title">Начнём с разговора о вашем пространстве</h3>
+          <p class="contacts__text">Оставьте заявку, и мы свяжемся с вами для консультации.</p>
+          <ul class="contacts__points">
+            <li>Ответим в течение рабочего дня</li>
+            <li>Обсудим задачи, сроки и бюджет</li>
+            <li>Подскажем, с какого этапа начать</li>
+          </ul>
+        </div>
+
+        <form class="contacts__form" id="contactForm" novalidate>
+          <label class="field">
+            <span class="field__label">Имя</span>
+            <input class="field__input" type="text" id="contactName" name="name" placeholder="Имя" autocomplete="name">
+          </label>
+          <label class="field">
+            <span class="field__label">Телефон</span>
+            <input class="field__input" type="tel" id="contactPhone" name="phone" placeholder="+7 ___ ___-__-__" autocomplete="tel">
+          </label>
+          <button class="btn btn--dark" type="submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__card">
+      <div class="footer__top">
+        <a class="logo" href="#top" aria-label="Мария Родионова — на главную">
+          <span class="logo__mark" aria-hidden="true">МР</span>
+          <span class="logo__text">Мария Родионова</span>
+        </a>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#services">Услуги</a>
+          <a href="#works">Работы</a>
+          <a href="#mood" data-nav>Настроение</a>
+          <a href="#booking">Калькулятор</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a class="btn btn--light" href="#booking">Оставить заявку</a>
+      </div>
+
+      <div class="footer__bottom">
+        <p>Дизайн интерьера · Проект под реализацию</p>
+        <p>Дизайнер — Мария Родионова</p>
+        <p>© 2026 Мария Родионова</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="houseModal" hidden>
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button>
+    <div class="modal__media">
+      <div class="modal__main"><img id="modalImage" src="assets/service-full-1.jpg" alt="" width="540" height="675"></div>
+      <div class="modal__thumbs" id="modalThumbs" hidden></div>
+    </div>
+    <div class="modal__body">
+      <p class="eyebrow" id="modalEyebrow">Услуга</p>
+      <h2 class="modal__title" id="modalTitle"></h2>
+      <p class="modal__desc" id="modalDesc"></p>
+      <p class="modal__price" id="modalPrice"></p>
+      <button class="btn btn--dark modal__book" id="modalBook" type="button">Оставить заявку</button>
+    </div>
+  </div>
+</div>
+
+<div class="cookie" id="cookieBanner" hidden>
+  <p>Мы используем файлы cookie, чтобы сайт работал удобнее. Продолжая просмотр, вы соглашаетесь с этим.</p>
+  <button class="btn btn--dark cookie__btn" type="button" id="cookieAccept">Согласен</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast__icon" aria-hidden="true">✓</span>
+  <div>
+    <strong>Заявка отправлена</strong>
+    <p>Мы свяжемся с вами в течение рабочего дня.</p>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
